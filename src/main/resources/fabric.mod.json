@@ -6,7 +6,7 @@
   "description": "Replaces how all water looks: depth absorption, refraction, reflections, simulated ripples, caustics and spray. Client-side and visual only.",
   "authors": ["Teziiy"],
   "contact": {
-    "homepage": "https://modrinth.com/mod/water-and-stuff",
+    "homepage": "https://modrinth.com/mod/water-stuff",
     "sources": "https://github.com/Teziiy/water-and-stuff",
     "issues": "https://github.com/Teziiy/water-and-stuff/issues"
   },
