@@ -168,7 +168,9 @@ Open it from **Mod Menu**, or just type **`/water`** in chat. No hotkeys to clas
 
 <div align="center">
 
-<sub>Everything above is real in-game footage of this mod, with colour grading, glow and frames added afterwards. Shader pack in the footage: [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) r5.10.1 by EminGT. The before and after was filmed without a pack. All settings are at their defaults, except where a clip shows the setting itself: wave height runs from 0 to 200%, and the colour clips run through several colours. The dive plays at a third of its speed; in the sunset only the sun is sped up, the water moves at its true speed. The figure is a stand-in player on a set path, and the cave behind the waterfall was built for the shot.</sub>
+<sub>Every clip above is real in-game footage of this mod, with colour grading, glow and frames added afterwards. The logo and section headers are artwork. Shader pack in the footage: [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) r5.10.1 by EminGT. The before and after was filmed without a pack. All settings are at their defaults, except where a clip shows the setting itself: wave height runs from 0 to 200%, and the colour clips run through several colours. The dive plays at a third of its speed; in the sunset only the sun is sped up, the water moves at its true speed. The figure is a stand-in player on a set path, and the cave behind the waterfall was built for the shot.</sub>
+
+<sub>Idea, direction and in-game testing by Teziiy. Code, artwork and text made with Claude, an AI assistant.</sub>
 
 <sub>Found a bug or have an idea? [Tell me on GitHub](https://github.com/Teziiy/water-and-stuff/issues). MIT licensed.</sub>
 

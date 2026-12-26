@@ -75,4 +75,4 @@ the test world and takes screenshots; see `WaterScenes.java` for the script comm
 
 ## Credits
 
-By Teziiy. [MIT licensed](LICENSE). The clips are real in-game footage, graded and framed afterwards; the shader pack in them is [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) r5.10.1 by EminGT, except in the before and after, which has none.
+Idea, direction and in-game testing by Teziiy. Code, artwork and text made with Claude, an AI assistant. [MIT licensed](LICENSE). The clips are real in-game footage, graded and framed afterwards; the shader pack in them is [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) r5.10.1 by EminGT, except in the before and after, which has none.
