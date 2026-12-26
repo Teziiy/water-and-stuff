@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "water-and-stuff-test",
+  "version": "1.0.0",
+  "name": "Water & Stuff tests",
+  "environment": "client",
+  "entrypoints": { "fabric-client-gametest": ["dev.waterandstuff.test.WaterScenes"] },
+  "mixins": ["water-and-stuff-test.mixins.json"]
+}
