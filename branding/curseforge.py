@@ -16,8 +16,6 @@ for a, b in LINKS.items():
 assert 'modrinth' not in s
 s = s.replace('<div align="center">', '<div align="center" markdown="1">')
 s = re.sub(r'</?sub>', '', s)
-# the editor only keeps widths in pixels; full-width pictures fit by themselves
-s = s.replace(' width="49%"', ' width="370"').replace(' width="100%"', '')
 h = markdown.markdown(s, extensions=['tables', 'md_in_html'])
 # the editor drops align on a div, so every paragraph carries its own
 out = []
