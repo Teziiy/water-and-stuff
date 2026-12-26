@@ -1,0 +1,24 @@
+# Autumn bay: coordinates belong to the world the page was filmed in.
+cmd time set 700
+film swell 64 1 385 65.4 -912 -80 2 | 389 65.2 -912.5 -84 1 | 393 65.6 -913 -88 1
+film coast 64 1 416 70 -940 32 9 | 411 68 -932 31 8 | 406 66.6 -924 30 7
+sun 11300 13500
+film sunset 70 1 420 68.5 -925 82 2 | 419 68.5 -925 82 2
+cmd time set 14200
+film moon 50 1 390 67 -915 -90 4 | 392 66.8 -915 -90 4
+cmd time set 5000
+cmd weather thunder
+film storm 60 1 400 68 -920 -120 6 | 403 67.4 -921.5 -122 5
+cmd weather clear
+# before and after, no shader pack
+pack off
+cmd time set 2500
+off
+film vcoast 60 1 416 70 -906 32 9 | 411 68 -898 31 8 | 406 66.6 -890 30 7
+on
+film mcoast 60 1 416 70 -906 32 9 | 411 68 -898 31 8 | 406 66.6 -890 30 7
+pack on
+sweep waveHeight 0 0 0.5 1 1.5 2 2
+film height 80 1 396 68 -905 -100 7
+sweep color 10A0A8 10A0A8 1E6FD0 1E6FD0 7A3FC8 7A3FC8 2FA85C 2FA85C C8506E C8506E 10A0A8
+film colour 100 1 400 66.5 -886 25 10
