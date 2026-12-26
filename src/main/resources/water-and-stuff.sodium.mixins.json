@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "dev.waterandstuff.mixin.sodium",
+  "plugin": "dev.waterandstuff.mixin.WaterAndStuffMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ChunkBuildOutputMixin", "ChunkBuilderMeshingTaskMixin", "DefaultFluidRendererMixin", "RenderSectionManagerMixin", "RenderSectionMixin", "ShaderChunkRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

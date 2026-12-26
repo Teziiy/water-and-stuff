@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.waterandstuff.mixin",
+  "plugin": "dev.waterandstuff.mixin.WaterAndStuffMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["FogRendererMixin", "ScreenEffectRendererMixin", "ParticleEngineMixin", "ChunkSectionLayerMixin", "LevelRendererAccess", "SectionCompilerMixin", "RenderSectionMixin", "LevelRendererMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

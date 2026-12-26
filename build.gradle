@@ -1,0 +1,60 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+version = project.mod_version
+group = project.maven_group
+base { archivesName = 'water-and-stuff' }
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'water-and-stuff-test'
+        enableGameTests = false
+        enableClientGameTests = true
+        eula = true
+    }
+}
+
+loom {
+    runs {
+        clientGameTest {
+            // -Pbackend=VULKAN|OPENGL  -Pscene=<names>  forwarded to the test harness
+            programArgs '--graphicsBackend', (project.findProperty('backend') ?: 'VULKAN'), '--width', '1920', '--height', '1080'
+            vmArg "-Dwater-and-stuff.scene=${project.findProperty('scene') ?: 'smoke'}"
+            vmArg "-Dwater-and-stuff.oit=${project.findProperty('oit') ?: 'false'}"
+            vmArg "-Dwater-and-stuff.tag=${project.findProperty('tag') ?: 'run'}"
+        }
+    }
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    exclusiveContent {
+        forRepository { maven { url = 'https://maven.terraformersmc.com/releases' } }
+        filter { includeGroup 'com.terraformersmc' }
+    }
+}
+
+dependencies {
+    // Optional at runtime: the mod works with these but never needs them.
+    compileOnly "maven.modrinth:sodium:${project.sodium_version}"
+    compileOnly "maven.modrinth:iris:${project.iris_version}"
+    compileOnly("com.terraformersmc:modmenu:${project.modmenu_version}") { transitive = false }
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+processResources {
+    def v = project.version
+    inputs.property 'version', v
+    filesMatching('fabric.mod.json') { expand 'version': v }
+}
+tasks.withType(JavaCompile).configureEach { it.options.release = 25 }
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}

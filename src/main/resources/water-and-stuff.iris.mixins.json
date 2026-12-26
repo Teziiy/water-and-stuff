@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "dev.waterandstuff.mixin.iris",
+  "plugin": "dev.waterandstuff.mixin.WaterAndStuffMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CommonUniformsMixin", "IrisMixin", "IrisRenderingPipelineMixin", "IrisSamplersMixin", "TransformPatcherMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
