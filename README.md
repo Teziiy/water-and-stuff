@@ -4,7 +4,7 @@
 Real waves, real depth, and light that bends, bounces and dances on the sea floor.<br>
 A client-side Fabric mod for Minecraft Java 26.4 and 26.4.1.</p>
 
-<p align="center"><b>Not released yet.</b> The first download will appear under Releases.</p>
+<p align="center"><a href="https://github.com/Teziiy/water-and-stuff/releases/latest"><b>Download the latest release</b></a></p>
 
 <p align="center"><img src="page/before-after.webp" alt="The same bay in vanilla water and in Water & Stuff, no shader pack" width="100%"></p>
 <p align="center"><img src="page/dive.webp" alt="A dive in slow motion" width="100%"></p>
