@@ -6,6 +6,7 @@ come back up at the settings. Clips sit in glass frames that fill with water the
 
 - `waterline.py` letters (strokes drawn for this mod, no font file), water, colour grading, frames
 - `logo.py`, `headers.py`, `icon.py` the artwork
+- `ingame.py` turns the moving icon into the one mod lists show inside the game
 - `build.py` makes every picture in `page/` from raw footage: `python build.py FOOTAGE OUT [NAME ...] [--still]`
 - `shots/` the scripts the footage was filmed with
 

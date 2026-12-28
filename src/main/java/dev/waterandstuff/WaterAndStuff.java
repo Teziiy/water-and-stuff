@@ -1,6 +1,7 @@
 package dev.waterandstuff;
 
 import dev.waterandstuff.compat.IrisWaves;
+import dev.waterandstuff.compat.MovingIcon;
 import dev.waterandstuff.compat.SodiumWater;
 import dev.waterandstuff.render.Pipelines;
 import dev.waterandstuff.render.SplitRenderPass;
@@ -95,6 +96,9 @@ public final class WaterAndStuff implements ClientModInitializer {
 			refresh();
 			RENDERER.tick(mc);
 		});
+		if (FabricLoader.getInstance().isModLoaded("modmenu")) {
+			ClientTickEvents.END_CLIENT_TICK.register(MovingIcon::tick);
+		}
 		// OIT off: pause vanilla's single pass just before see-through terrain. OIT on: its solid pass has already closed.
 		LevelRenderEvents.BEFORE_TRANSLUCENT_TERRAIN.register(ctx -> {
 			if (active && !overPack && ctx.oitStage() == null && ctx.renderPass() instanceof SplitRenderPass split) {
