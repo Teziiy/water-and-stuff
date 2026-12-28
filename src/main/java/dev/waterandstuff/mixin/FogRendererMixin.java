@@ -18,7 +18,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 /** Under water our own absorption replaces vanilla's flat blue fog, so that fog is moved out of sight. */
 @Mixin(FogRenderer.class)
 abstract class FogRendererMixin {
-	@Inject(method = "setupFog", at = @At("RETURN"))
+	// Early (order 500), because Sodium copies the fog at this same point: after it, blocks would keep the blue fog under our own light.
+	@Inject(method = "setupFog", at = @At("RETURN"), order = 500)
 	private void waterandstuff$clearWaterFog(Camera camera, int renderDistance, DeltaTracker delta, float darken, ClientLevel level, boolean bossFog, CallbackInfoReturnable<FogData> cir) {
 		if (!WaterAndStuff.active() || !WaterAndStuff.config().underwater || camera.getFogType() != FogType.WATER) {
 			return;
